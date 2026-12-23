@@ -14,6 +14,14 @@
 
 ---
 
+![](https://github.com/lucylow/mobile-ai-agents-Adaptive-Study-Lab-Companion/blob/main/fdsf.png?raw=true)
+
+![](https://github.com/lucylow/mobile-ai-agents-Adaptive-Study-Lab-Companion/blob/main/fdsfs.png?raw=true)
+
+![](https://github.com/lucylow/mobile-ai-agents-Adaptive-Study-Lab-Companion/blob/main/fsdf.png)
+
+
+
 # 1. Project Overview
 
 Adaptive Study & Lab Companion is a mobile-first intelligent learning environment built around a coordinated ecosystem of AI agents.
